@@ -10,7 +10,7 @@ service_name = 'your_service_name'  # e.g., 'orcl'
 # Create the connection string
 dsn = oracledb.makedsn(host, port, service_name=service_name)
 
-# Establish the connection
+# Disconnecting
 connection = None
 cursor = None
 
