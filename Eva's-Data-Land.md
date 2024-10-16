@@ -1,1 +1,0 @@
-Welcome to the Eva's Data Land. Here you will find useful definitions and codes related to data. Including but not limited to: Data Warehouse, Data Pipeline, Data Visualization, Machine Learning, etc. 
